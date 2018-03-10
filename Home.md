@@ -1,1 +1,27 @@
-Welcome to the 2018.1-Grupo4 wiki!
+Bem vindo ao repositório do projeto Nexte para android.
+
+## Equipe de Gerenciamento
+
+| Nome                  | E-mail                     | Github              |
+|-----------------------|----------------------------|---------------------|
+| Geovanni Oliveira|  | [@Geovannioj](https://github.com/Geovannioj)|
+| Guilherme Baldissera| | [@guibaldissera](https://github.com/guibaldissera) |
+| Miguel Pimentel| | [@miguelpimentel](https://github.com/miguelpimentel)|
+| Luis Gustavo| luis.gustavo3013@hotmail.com | [@Luis-gustavo](https://github.com/vitorfhc)|
+
+
+## Equipe de Desenvolvimento
+
+| Nome                  | E-mail                     | Github              |
+|-----------------------|----------------------------|---------------------|
+| Alexandre Miguel|  | [@aleronupe](https://github.com/aleronupe)|
+| Gabriel Albino|  | [@gabrielalbino](https://github.com/gabrielalbino)|
+| Helena Goulart|  | [@helenagourlat](https://github.com/helenagoulart)|
+| Larissa Sales|  | [@larissa-sales](https://github.com/larissa-sales)|
+| Letícia Meneses|  | [@mbslet](https://github.com/mbslet)|
+| Lorrany Freire|  | [@lorranyh](https://github.com/lorranyh)|
+
+## Coaches
+
+| Nome                  | E-mail                     | Github              |
+|-----------------------|----------------------------|---------------------|
