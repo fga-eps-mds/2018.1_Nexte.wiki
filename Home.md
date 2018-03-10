@@ -17,7 +17,7 @@ Bem vindo ao repositório do projeto Nexte para android.
 | Alexandre Miguel|  | [@aleronupe](https://github.com/aleronupe)|
 | Gabriel Albino|  | [@gabrielalbino](https://github.com/gabrielalbino)|
 | Helena Goulart|  | [@helenagourlat](https://github.com/helenagoulart)|
-| Larissa Sales|  | [@larissa-sales](https://github.com/larissa-sales)|
+| Larissa Sales| larissa.s.sales@outlook.com | [@larissa-sales](https://github.com/larissa-sales)|
 | Letícia Meneses|  | [@mbslet](https://github.com/mbslet)|
 | Lorrany Freire|  | [@lorranyh](https://github.com/lorranyh)|
 
