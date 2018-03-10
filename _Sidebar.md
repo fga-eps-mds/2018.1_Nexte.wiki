@@ -1,3 +1,8 @@
+#### Políticas do projeto
+* [Folha de Estilo]()
+* [Branches]()
+* [Commits]()
+----
 #### Documentos
 * [Documento de Arquitetura]()
 * [Documento de Visão]()  
