@@ -4,7 +4,7 @@ Bem vindo ao repositório do projeto Nexte para android.
 
 | Nome                  | E-mail                     | Github              |
 |-----------------------|----------------------------|---------------------|
-| Geovanni Oliveira|  | [@Geovannioj](https://github.com/Geovannioj)|
+| Geovanni Oliveira| geovannirock@gmail.com | [@Geovannioj](https://github.com/Geovannioj)|
 | Guilherme Baldissera| | [@guibaldissera](https://github.com/guibaldissera) |
 | Miguel Pimentel| | [@miguelpimentel](https://github.com/miguelpimentel)|
 | Luis Gustavo| luis.gustavo3013@hotmail.com | [@Luis-gustavo](https://github.com/vitorfhc)|
