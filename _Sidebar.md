@@ -1,4 +1,8 @@
 ## Nexte
+
+[![Icon-_App-1024x1024.png](https://s14.postimg.org/6zkzknic1/Icon-_App-1024x1024.png)](https://postimg.org/image/gww0dppxp/)
+
+
 #### Políticas do projeto
 * [Folha de Estilo](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Folha-de-Estilo)
 * [Branches](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Pol%C3%ADtica-de-Branches)
