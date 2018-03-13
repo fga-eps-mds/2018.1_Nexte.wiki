@@ -25,6 +25,7 @@
 * [Estrutura Analítica do Projeto]()
 * [Roadmap]()
 * [Plano de Comunicação]()
+* [Metodologia do Projeto](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Metodologia-do-Projeto)
   
 ----
 
