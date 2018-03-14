@@ -5,22 +5,22 @@
 | 12/03/2018| 1.0 |Criação do documento | Miguel Pimentel |  
 -------------------------------------------------------------------------------------------------
 
-Número da Sprint: 0
+**Número da Sprint:** 0
 
-Data de ínicio: 08/03/2018
+**Data de ínicio:** 08/03/2018
 
-Data de término: 10/03/2018
+**Data de término:** 10/03/2018
 
-Tempo de Duração: Dois dias
+**Tempo de Duração:** Dois dias
 
 
 ## **Planejamento**
 
-Pontos Planejados: Não se aplica
+**Pontos Planejados:** Não se aplica
 
-Pontos Adicionados: Não se aplica
+**Pontos Adicionados:** Não se aplica
 
-Pontos totais: Não se aplica
+**Pontos totais:** Não se aplica
 
 ### **Papéis**
 
@@ -68,9 +68,11 @@ Não se aplica
 
 ### **Retrospectiva**
 
-Pontos Negativos: Demora para decidir time.
-Pontos Positivos: Treinamentos, time completo nas reuniões.
-Melhorias: Mais tempo para sprints, adotar mais rituais ágeis no desenvolvimento do projeto.
+**Pontos Negativos:** Demora para decidir time.
+
+**Pontos Positivos:** Treinamentos, time completo nas reuniões.
+
+**Melhorias:** Mais tempo para sprints, adotar mais rituais ágeis no desenvolvimento do projeto.
 
 
 ## **Análise do Scrum Master**
