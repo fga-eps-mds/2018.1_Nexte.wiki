@@ -7,6 +7,7 @@
 * [Folha de Estilo](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Folha-de-Estilo)
 * [Branches](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Pol%C3%ADtica-de-Branches)
 * [Commits](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Politica-de-Commits)
+* [Issues](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Pol%C3%ADtica-de-criação-de-Issue)
 ----
 
 ### Dojos
