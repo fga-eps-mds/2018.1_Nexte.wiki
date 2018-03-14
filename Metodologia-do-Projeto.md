@@ -4,6 +4,7 @@
 |:----:|:------:|:---------:|:-----:|
 | 13/03/2018 | 0.1 | Criado estrutura inicial do documento  | Luis Gustavo |
 | 13/03/2018 | 0.2 |  Adicionado Papel do scrum master e time de desenvolvimento, introdução e ritos | Luis Gustavo |
+| 13/03/2018 | 0.2 |  Adicionado nova responsabilidade para a equipe de desenvolvimento | Luis Gustavo |
 
 # Sumário
 
@@ -48,6 +49,7 @@ São tarefas do time de desenvolvimento:
 - Desenvolver funcionalidades;
 - Testar funcionalidades;
 - Montar *backlog* da *sprint*;
+- Elaborar folha de estilo;
 
 ## 3. Ritos
 Cada *sprint* se inicia ao domingo e termina ao sábado.
