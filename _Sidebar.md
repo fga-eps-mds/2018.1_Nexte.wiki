@@ -18,7 +18,7 @@
 
 #### Sprints
 
-* [Sprint 0]()
+* [Sprint 0](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Sprint-0)
 
 #### Gerência de Projeto
 * [Termo de Abertura do Projeto]()
