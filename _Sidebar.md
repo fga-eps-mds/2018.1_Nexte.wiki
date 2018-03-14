@@ -6,10 +6,13 @@
 ### Políticas do projeto
 * [Folha de Estilo](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Folha-de-Estilo)
 * [Branches](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Pol%C3%ADtica-de-Branches)
+
+----
+### Templates
 * [Commits](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Politica-de-Commits)
 * [Issues](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Pol%C3%ADtica-de-criação-de-Issue)
+* [Template Pull Request](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Template-Pull-Request)
 ----
-
 ### Dojos
 * [Git](https://docs.google.com/presentation/d/1s3zNxg3oZ3pPr-A-H0uQEgeY23vqqeVleWIj96Wl8ps/edit) 
 * [Metodologia Ágil](https://docs.google.com/presentation/d/1f5jp_SmQMbZcO0_bKq7XrbccIw_q7LtWE-TEH8G1NMU/edit)  
