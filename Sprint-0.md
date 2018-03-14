@@ -1,6 +1,9 @@
 
-
-# **Sprint 0**
+### Histórico da Revisão
+| Data | Versão | Descrição | Autor |
+|---|---|---|---|
+| 12/03/2018| 1.0 |Criação do documento | Miguel Pimentel |  
+-------------------------------------------------------------------------------------------------
 
 Número da Sprint: 0
 
