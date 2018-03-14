@@ -3,6 +3,7 @@
 |---|---|---|---|
 | 14/03/2018| 0.1 |Criação da estrutura do documento | Luis Gustavo |  
 | 14/03/2018| 0.2 |Adicionado papeis, priorização, pareamentos e backlog | Luis Gustavo |  
+| 14/03/2018| 0.3 |Adicionado item no backlog | Luis Gustavo |  
 -------------------------------------------------------------------------------------------------
 
 **Número da Sprint:** 1
@@ -49,6 +50,7 @@ A priorização dessa *sprint* foi em ambas equipes, de gerência e de desenvolv
 | [#24](https://github.com/fga-gpp-mds/2018.1-Grupo4/issues/24) | Nova |
 | [#10](https://github.com/fga-gpp-mds/2018.1-Grupo4/issues/10) | Nova |
 | [#22](https://github.com/fga-gpp-mds/2018.1-Grupo4/issues/22) | Nova |
+| [#23](https://github.com/fga-gpp-mds/2018.1-Grupo4/issues/22) | Nova |
 | [#20](https://github.com/fga-gpp-mds/2018.1-Grupo4/issues/20) | Nova |
 | [#06](https://github.com/fga-gpp-mds/2018.1-Grupo4/issues/6) | Nova |
 | [#05](https://github.com/fga-gpp-mds/2018.1-Grupo4/issues/5) | Nova |
