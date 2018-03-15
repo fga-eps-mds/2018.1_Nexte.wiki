@@ -6,6 +6,8 @@
 | 13/03/2018 | 0.2 |  Adicionado Papel do scrum master e time de desenvolvimento, introdução e ritos | Luis Gustavo |
 | 13/03/2018 | 0.3 |  Adicionado nova responsabilidade para a equipe de desenvolvimento | Luis Gustavo |
 | 15/03/2018 | 0.4 |  Arrumado sumário | Luis Gustavo |
+| 15/03/2018 | 0.5 |  Adicionando  Metodologia XP e SCRUM| Miguel Pimentel |
+
 
 # Sumário
 
