@@ -48,4 +48,6 @@
 ----
 ### Dojos
 * [Git](https://docs.google.com/presentation/d/1s3zNxg3oZ3pPr-A-H0uQEgeY23vqqeVleWIj96Wl8ps/edit) 
-* [Metodologia Ágil](https://docs.google.com/presentation/d/1f5jp_SmQMbZcO0_bKq7XrbccIw_q7LtWE-TEH8G1NMU/edit)  
+* [Metodologia Ágil](https://docs.google.com/presentation/d/1f5jp_SmQMbZcO0_bKq7XrbccIw_q7LtWE-TEH8G1NMU/edit)
+* [Gitflow]()
+* [Arquitetura]()  
