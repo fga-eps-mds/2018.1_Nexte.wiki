@@ -26,6 +26,8 @@
 * [Protótipo]()
 
 ----
+### Definições
+* [[Definição de Pronto]]
 
 ### Templates
 * [Issues](https://github.com/fga-gpp-mds/2018.1-Grupo4/wiki/Pol%C3%ADtica-de-criação-de-Issue)
