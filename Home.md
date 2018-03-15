@@ -15,10 +15,10 @@ Bem vindo ao repositório do projeto Nexte para android.
 | Nome                  | E-mail                     | Github              |
 |-----------------------|----------------------------|---------------------|
 | Alexandre Miguel| aleronupe@gmail.com | [@aleronupe](https://github.com/aleronupe)|
-| Gabriel Albino|  | [@gabrielalbino](https://github.com/gabrielalbino)|
+| Gabriel Albino| enggabrielalbino@gmail.com | [@gabrielalbino](https://github.com/gabrielalbino)|
 | Helena Goulart| helenabretasg@gmail.com | [@helenagoulart](https://github.com/helenagoulart)|
 | Larissa Sales| larissa.s.sales@outlook.com | [@larissa-sales](https://github.com/larissa-sales)|
-| Letícia Meneses|  | [@mbslet](https://github.com/mbslet)|
+| Letícia Meneses| lmbs.geo@gmail.com | [@mbslet](https://github.com/mbslet)|
 | Lorrany Freire|  | [@lorranyh](https://github.com/lorranyh)|
 
 ## Coaches
