@@ -55,5 +55,6 @@ A priorização dessa *sprint* foi em ambas equipes, de gerência e de desenvolv
 | [#06](https://github.com/fga-gpp-mds/2018.1-Grupo4/issues/6) | Nova |
 | [#05](https://github.com/fga-gpp-mds/2018.1-Grupo4/issues/5) | Nova |
 | [#15](https://github.com/fga-gpp-mds/2018.1-Grupo4/issues/15) | Nova |
+| [#34](https://github.com/fga-gpp-mds/2018.1-Grupo4/issues/34) | Nova |
 
 
