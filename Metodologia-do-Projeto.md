@@ -6,7 +6,7 @@
 | 13/03/2018 | 0.2 |  Adicionado Papel do scrum master e time de desenvolvimento, introdução e ritos | Luis Gustavo |
 | 13/03/2018 | 0.3 |  Adicionado nova responsabilidade para a equipe de desenvolvimento | Luis Gustavo |
 | 15/03/2018 | 0.4 |  Arrumado sumário | Luis Gustavo |
-| 15/03/2018 | 0.5 |  Adicionando  Metodologia XP e SCRUM| Miguel Pimentel |
+| 15/03/2018 | 0.5 |  Adicionando papel arquitetura| Miguel Pimentel |
 
 
 # Sumário
@@ -43,6 +43,12 @@ Durante a *Release 1* o responsável por esse papel é o [Luis Gustavo](https://
 ### 2.2. Devops
 
 ### 2.3. Arquitetura
+No desenvolvimento do projeto foi definido como responsável pela arquitetura o membro [Miguel Pimentel](https://github.com/miguelpimentel) que tem como responsabilidade:
+
+- Limitar as escolhas dentro do desenvolvimento em relação: A padrões de projetos a serem utilizados; Definir/Criar frameworks a serem utilizados no processo de desenvolvimento.
+- Identificar pontos de reutilização de código no desenvolvimento do projeto por meio: Enxergar de forma mais abrangente; projeto baseando-se em componentes; e ter contato com todos os produtos desenvolvidos ao longo do projeto.
+- Definir escolhas em relação: A arquitetura ser fragmentada em pequenos formatos como forma de diminuir a complexidade no processo de desenvolvimento;
+- Ter domínio em relação: Função componentes; dependência de componentes; e comunicar arquitetura ao time de desenvolvimento.
 
 ### 2.4. Time de Desenvolvimento
 São tarefas do time de desenvolvimento:
