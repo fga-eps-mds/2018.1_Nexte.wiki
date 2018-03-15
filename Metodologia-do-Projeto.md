@@ -4,21 +4,22 @@
 |:----:|:------:|:---------:|:-----:|
 | 13/03/2018 | 0.1 | Criado estrutura inicial do documento  | Luis Gustavo |
 | 13/03/2018 | 0.2 |  Adicionado Papel do scrum master e time de desenvolvimento, introdução e ritos | Luis Gustavo |
-| 13/03/2018 | 0.2 |  Adicionado nova responsabilidade para a equipe de desenvolvimento | Luis Gustavo |
+| 13/03/2018 | 0.3 |  Adicionado nova responsabilidade para a equipe de desenvolvimento | Luis Gustavo |
+| 15/03/2018 | 0.4 |  Arrumado sumário | Luis Gustavo |
 
 # Sumário
 
-[1. Introdução](#1-Introdução)
+[1. Introdução](#1-introdução)
 
-[2. Papéis](#2-Papéis)
+[2. Papéis](#2-papéis)
 
-[3. Ritos](#3-Ritos)
+[3. Ritos](#3-ritos)
 
-4. XP(Pareamentos)
+[4. XP](#4-xp)
 
-5. Kanban
+[5. Kanban](#5-kanban)
 
-[6. Referências](#6-Referências)
+[6. Referências](#6-referências)
 
 ## 1. Introdução
 Ao longo de todo o projeto será empregado metodologia de desenvolvimento ágil. No projeto será utilizado uma adaptação do Scrum e também será empregados práticas das *frameworks* XP e Kanban.
@@ -72,7 +73,7 @@ A retrospectiva da *sprint* ocorrerá ao final de cada *sprint* nela serão aval
 ### 3.4. Planejamento da *Sprint*
 Na reunião de planejamento de *sprint* será planejado todo o trabalho a ser feito na respectiva *sprint*, nela será definida o objetivo da *sprint*.Essa reunião ocorrerá durante a reunião de sábado da equipe e deverá durar até 2h.
 
-## 4. XP(Pareamentos)
+## 4. XP
 
 ## 5. Kanban
 
