@@ -124,4 +124,4 @@ Oriundo do japonés KANBAN significa cartão ou sinalização. É um método par
 
 <br/>
 
-><p align="justify">Extreme Programming Conceitos e Práticas. Disponível em: <a href="https://imasters.com.br/desenvolvimento/arquitetura-de-software-em-devops/?trace=1519021197&source=single">https://imasters.com.br/desenvolvimento/arquitetura-de-software-em-devops/?trace=1519021197&source=single</a>. Acessado em 15/03/2018</p>
+><p align="justify"> Arquitetura de Software em DevOps. Disponível em: <a href="https://imasters.com.br/desenvolvimento/arquitetura-de-software-em-devops/?trace=1519021197&source=single">https://imasters.com.br/desenvolvimento/arquitetura-de-software-em-devops/?trace=1519021197&source=single</a>. Acessado em 15/03/2018</p>
