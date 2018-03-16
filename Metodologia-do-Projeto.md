@@ -7,6 +7,8 @@
 | 13/03/2018 | 0.3 |  Adicionado nova responsabilidade para a equipe de desenvolvimento | Luis Gustavo |
 | 15/03/2018 | 0.4 |  Arrumado sumário | Luis Gustavo |
 | 15/03/2018 | 0.5 |  Adicionando papel arquitetura| Miguel Pimentel |
+| 15/03/2018 | 0.5 |  Adicionando metodologia XP e Scrum| Miguel Pimentel |
+
 
 
 # Sumário
