@@ -7,7 +7,8 @@
 | 13/03/2018 | 0.3 |  Adicionado nova responsabilidade para a equipe de desenvolvimento | Luis Gustavo |
 | 15/03/2018 | 0.4 |  Arrumado sumário | Luis Gustavo |
 | 15/03/2018 | 0.5 |  Adicionando papel arquitetura| Miguel Pimentel |
-| 15/03/2018 | 0.5 |  Adicionando metodologia XP e Scrum| Miguel Pimentel |
+| 15/03/2018 | 0.6 |  Adicionando metodologia XP e Scrum| Miguel Pimentel |
+| 15/03/2018 | 0.7 |  Adicionando papel DevOps| Miguel Pimentel |
 
 
 
@@ -42,7 +43,15 @@ Durante a *Release 1* o responsável por esse papel é o [Luis Gustavo](https://
 - Garantir que nos ritos os dados sobre a equipe e a *sprint* estejam disponíveis;
 - Garantir que as reuniões sejam preparadas e que não demore mais que o tempo estipulado;
 
-### 2.2. Devops
+### 2.2. DevOps
+
+Neste projeto foi definido como arquiteto devOps o membro [Guilherme Baldissera](https://github.com/guibaldissera) que tem como responsabilidades:
+
+- Engajar-se em operações como um cliente e parceiro, em que “uma das partes interessadas é a primeira classe”, - em desenvolvimento.
+- Envolver os desenvolvedores em tratamento de incidentes. 
+- Garantir que todas as alterações de código e configurações sejam feitas usando mecanismos automatizados, rastreáveis ​​e repetíveis.
+- Implantação contínua de mudanças do check-in para produção.
+- Infraestrutura como código.
 
 ### 2.3. Arquitetura
 No desenvolvimento do projeto foi definido como responsável pela arquitetura o membro [Miguel Pimentel](https://github.com/miguelpimentel) que tem como responsabilidade:
@@ -112,3 +121,7 @@ Oriundo do japonés KANBAN significa cartão ou sinalização. É um método par
 <br/>
 
 ><p align="justify">Extreme Programming Conceitos e Práticas. Disponível em: <a href="https://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498">https://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498</a>. Acessado em 10/03/2018</p>
+
+<br/>
+
+><p align="justify">Extreme Programming Conceitos e Práticas. Disponível em: <a href="https://imasters.com.br/desenvolvimento/arquitetura-de-software-em-devops/?trace=1519021197&source=single">https://imasters.com.br/desenvolvimento/arquitetura-de-software-em-devops/?trace=1519021197&source=single</a>. Acessado em 15/03/2018</p>
