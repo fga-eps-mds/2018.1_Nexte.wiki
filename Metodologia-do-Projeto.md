@@ -85,6 +85,8 @@ Na reunião de planejamento de *sprint* será planejado todo o trabalho a ser fe
 
 ## 5. Kanban
 
+Oriundo do japonés KANBAN significa cartão ou sinalização. É um método para a implantação de mudanças que não prescreve papéis ou práticas específicas. No caso, ajudaria na nossa metodologia como algo suplementar, dando uma visão clara das tarefas, seus responsáveis e seu status. Para a implementação desta técnica, utilizou-se de ferramentas como o ZenHub e o taiga, ambos interligados ao Git e Slack.
+
 ## 6. Referências
 ><p align="justify">O que é o Scrum?. Disponível em: <a href="http://www.desenvolvimentoagil.com.br/scrum/">http://www.desenvolvimentoagil.com.br/scrum/</a>. Acessado em 13/03/2018</p>
 
