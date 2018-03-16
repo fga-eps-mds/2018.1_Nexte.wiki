@@ -15,7 +15,7 @@
 
 [2. Papéis](#2-papéis)
 
-[3. Ritos](#3-ritos)
+[3. Scrum Ritos](#3-ritos)
 
 [4. XP](#4-xp)
 
@@ -60,7 +60,7 @@ São tarefas do time de desenvolvimento:
 - Montar *backlog* da *sprint*;
 - Elaborar folha de estilo;
 
-## 3. Ritos
+## 3. Scrum Ritos
 Cada *sprint* se inicia ao domingo e termina ao sábado.
 
 ### 3.1. *Daily Scrum*
@@ -83,13 +83,30 @@ Na reunião de planejamento de *sprint* será planejado todo o trabalho a ser fe
 
 ## 4. XP
 
+Além do SCRUM, o desenvolvimento deste projeto adotou algumas práticas do Extreme Programming(XP) como forma de promover práticas que tenham impacto diretamente em código, destacando-se:
+
+- Jogo de Planejamento (Planning Game)
+- Fases pequenas (Small Releases)
+- Metáfora (Metaphor)
+- Design Simples (Simple Design)
+- Testes de Aceitação (Customer Tests)
+- Programação Pareada (Pair Programming)
+- Padronização do Codigo (Coding Standards)
+- Refatoração (Refactoring)
+- Integração Contínua (Continuous Integration)
+
 ## 5. Kanban
 
 Oriundo do japonés KANBAN significa cartão ou sinalização. É um método para a implantação de mudanças que não prescreve papéis ou práticas específicas. No caso, ajudaria na nossa metodologia como algo suplementar, dando uma visão clara das tarefas, seus responsáveis e seu status. Para a implementação desta técnica, utilizou-se de ferramentas como o ZenHub e o taiga, ambos interligados ao Git e Slack.
 
 ## 6. Referências
+
 ><p align="justify">O que é o Scrum?. Disponível em: <a href="http://www.desenvolvimentoagil.com.br/scrum/">http://www.desenvolvimentoagil.com.br/scrum/</a>. Acessado em 13/03/2018</p>
 
 <br/>
 
 ><p align="justify">Scrum Guide. Disponível em: <a href="https://www.scrumguides.org/scrum-guide.html">https://www.scrumguides.org/scrum-guide.html<a>. Acessado em 13/03/2018</p>
+
+<br/>
+
+><p align="justify">Extreme Programming Conceitos e Práticas. Disponível em: <a href="https://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498">https://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498</a>. Acessado em 10/03/2018</p>
