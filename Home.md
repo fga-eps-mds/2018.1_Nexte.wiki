@@ -19,7 +19,7 @@ Bem vindo ao repositório do projeto Nexte para android.
 | Helena Goulart| helenabretasg@gmail.com | [@helenagoulart](https://github.com/helenagoulart)|
 | Larissa Sales| larissa.s.sales@outlook.com | [@larissa-sales](https://github.com/larissa-sales)|
 | Letícia Meneses| lmbs.geo@gmail.com | [@mbslet](https://github.com/mbslet)|
-| Lorrany Freire|  | [@lorranyh](https://github.com/lorranyh)|
+| Lorrany Freire| lorranyfreire@hotmail.com | [@lorranyh](https://github.com/lorranyh)|
 
 ## Coaches
 
